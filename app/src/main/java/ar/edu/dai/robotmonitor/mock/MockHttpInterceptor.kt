@@ -1,8 +1,8 @@
 package ar.edu.dai.robotmonitor.mock
 
 import android.util.Log
-import ar.edu.dai.robotmonitor.remote.OperationReply
-import ar.edu.dai.robotmonitor.remote.OperatorDto
+import ar.edu.dai.robotmonitor.data.remote.OperationReply
+import ar.edu.dai.robotmonitor.data.remote.OperatorDto
 import com.google.gson.Gson
 import okhttp3.Interceptor
 import okhttp3.MediaType

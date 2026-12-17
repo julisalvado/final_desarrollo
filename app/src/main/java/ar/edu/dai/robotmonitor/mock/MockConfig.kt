@@ -1,6 +1,6 @@
 package ar.edu.dai.robotmonitor.mock
 
-import ar.edu.dai.robotmonitor.remote.RobotDto
+import ar.edu.dai.robotmonitor.data.remote.RobotDto
 
 enum class OperatorSource { PUBLIC, MOCK }
 
